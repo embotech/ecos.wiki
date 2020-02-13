@@ -1,1 +1,1 @@
-Welcome to the ecos wiki!
+Welcome to the ecos wiki! We are currently in the process of transferring our documentation here, so things may be incomplete or not well-formatted yet. This message will be removed once the transfer is over.
