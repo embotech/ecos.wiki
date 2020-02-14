@@ -9,4 +9,6 @@ This wiki contains information about how to use ECOS.
 
 ## Usage from various languages
 
-* [C API](Usage-from-C)
+* [C](Usage-from-C)
+* [CVX](Usage-from-CVX)
+* [CVXPY](Usage-from-CVXPY)
