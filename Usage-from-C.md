@@ -1,13 +1,3 @@
-This page is structured as follows:
-
-  - <span>[Using ECOS in C](#ECOS_C_API_Using_ECOS)</span>: Procedure on
-    how to use ECOS in C.
-  - <span>[ECOS Exitcodes](#ECOS_C_API_Exitcodes)</span>: A list of ECOS
-    exitcodes.
-  - <span>[Solving Mixed-Integer SOCPs](#ECOS_C_API_MISOCPs)</span>:
-    Description on how one can solve mixed-integer second order cone
-    programs using ECOS in C.
-
 ## <span id="dnn_ctr869_dnnTITLE_titleLabel" class="c_title_FireBrick">Using ECOS from C</span>
 
 To solve the convex second-order cone problem
