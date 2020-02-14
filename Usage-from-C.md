@@ -35,8 +35,7 @@ First, we need a struct that holds all data ECOS requires for solving
 the problem:
 
 ```C
-
-\#include \<ecos.h\>  
+#include <ecos.h>  
 …  
 pwork* mywork;
 
@@ -79,7 +78,7 @@ After the initialization is done, you can call the solve function, which
 contains the actual interior point method, by
 
 ```C
-idxint ECOS\_solve(pwork\* w);
+idxint ECOS_solve(pwork* w);
 ```
 
 The return value is an integer, see below.
@@ -89,7 +88,7 @@ The return value is an integer, see below.
 Call
 
 ```C
-void ECOS\_cleanup(pwork\* w, idxint keepvars);
+void ECOS_cleanup(pwork* w, idxint keepvars);
 ```
 
 to free all allocated memory.
