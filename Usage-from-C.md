@@ -1,5 +1,3 @@
-## <span id="dnn_ctr869_dnnTITLE_titleLabel" class="c_title_FireBrick">Using ECOS from C</span>
-
 To solve the convex second-order cone problem
 
 ![](https://latex.codecogs.com/png.latex?%5Cbegin%7Bmatrix%7D%0A%7B%5Ctext%7Bminimize%7D%5C%20%5C%20%7D%20%26%20%7Bc%5E%7BT%7Dx%7D%20%5C%5C%0A%7B%5Ctext%7Bsubject%5C%20to%7D%5C%20%5C%20%7D%20%26%20%7BAx%20%3D%20b%7D%20%5C%5C%0A%20%26%20%7BGx%20%5Cpreceq_%7BK%7Dh%7D%20%5C%5C%0A%5Cend%7Bmatrix%7D
