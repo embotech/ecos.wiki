@@ -18,6 +18,8 @@ SDPs, but these are automatically converted to SOC cones. See [Issue
 \#8](https://github.com/embotech/ecos/issues/8) for more information.
 
 
+## Installing ECOS for use with CVX
+
 Make sure you have a recent version of CVX installed in MATLAB®. Once
 CVX is installed, add your ECOS directory to your MATLAB® install path
 as described [here](http://176.10.116.53:8080/ECOS/Install) and then run
