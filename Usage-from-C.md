@@ -131,17 +131,17 @@ functions as for ECOS (Setup, Solve and Cleanup).
 Use the following function to initialize ECOS\_BB:
 
 ```C
-ecos\_bb\_pwork\* ecos\_bb\_setup(idxint n, idxint m, idxint p,  
-                             idxint l, idxint ncones, idxint\* q, idxint
+ecos_bb_pwork* ecos_bb_setup(idxint n, idxint m, idxint p,  
+                             idxint l, idxint ncones, idxint* q, idxint
 e,  
-                             pfloat\* Gpr, idxint\* Gjc, idxint\* Gir,  
-                             pfloat\* Apr, idxint\* Ajc, idxint\* Air,  
-                             pfloat\* c, pfloat\* h, pfloat\* b,  
-                             idxint num\_bool\_vars, idxint\*
-bool\_vars\_idx,  
-                             idxint num\_int\_vars, idxint\*
-int\_vars\_idx,  
-                             settings\_bb\* stgs);
+                             pfloat* Gpr, idxint* Gjc, idxint* Gir,  
+                             pfloat* Apr, idxint* Ajc, idxint* Air,  
+                             pfloat* c, pfloat* h, pfloat* b,  
+                             idxint num_bool_vars, idxint*
+bool_vars_idx,  
+                             idxint num_int_vars, idxint*
+int_vars_idx,  
+                             settings_bb* stgs);
 ```
 
 where you have to pass similar arguments as above, and the following
@@ -165,7 +165,7 @@ After the initialization is done, you can call the solve function, which
 contains the branch and bound wrapper around the core ECOS solver, by
 
 ```C
-idxint ecos\_bb\_solve(ecos\_bb\_pwork\* w);
+idxint ecos_bb_solve(ecos_bb_pwork* w);
 ```
 
 The return value is an integer indicating the exit code, see the list
@@ -176,7 +176,7 @@ above.
 Call
 
 ```C
-void ecos\_bb\_cleanup(ecos\_bb\_pwork\* w);
+void ecos_bb_cleanup(ecos_bb_pwork\* w);
 ```
 
 to free all allocated memory.
