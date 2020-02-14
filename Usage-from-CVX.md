@@ -106,5 +106,4 @@ subject to
   norm( A*x-y, 2 ) <= e  
   
 cvx_end  
-fprintf('x reconstructed with %4.2f%% non-zero entries.\n',
-nnz(abs(x)>=1e-8)/length(x)*100);
+fprintf('x reconstructed with %4.2f%% non-zero entries.\n', nnz(abs(x)>=1e-8)/length(x)*100);
