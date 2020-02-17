@@ -4,8 +4,7 @@ Download Julia from [here](http://julialang.org/downloads/) and add the
 binary to your PATH, for example type
 
 ```bash
-export
-PATH="/Applications/Julia-0.3.2.app/Contents/Resources/julia/bin:$PATH"
+export PATH="/Applications/Julia-0.3.2.app/Contents/Resources/julia/bin:$PATH"
 ```
 or add this to your shell configuration to make it permanent.
 
@@ -38,10 +37,10 @@ and an example of usage can be found in `test/direct.jl`.
 ECOS.jl also supports the [JuliaOpt](http://www.juliaopt.org/)
 [MathProgBase](https://github.com/JuliaOpt/MathProgBase.jl) standard
 solver interface. This interface can be used to solve linear programs
-using loadproblem\! (see test/mpb\_lin.jl) and SOCPs through
-loadconicproblem\!
+using `loadproblem\!` (see `test/mpb\_lin.jl`) and SOCPs through
+`loadconicproblem\!`
 ([documentation](http://mathprogbasejl.readthedocs.org/en/latest/conic.html),
-MathProgBase.jl/test/conicinterface.jl). Thanks to this support ECOS can
+`MathProgBase.jl/test/conicinterface.jl`). Thanks to this support ECOS can
 be used as a solver with both the
 [JuMP](https://github.com/JuliaOpt/JuMP.jl) and (in the very near
 future) [Convex.jl](https://github.com/cvxgrp/Convex.jl) modeling
