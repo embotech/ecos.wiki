@@ -15,3 +15,4 @@ This wiki contains information about how to use ECOS.
 * [Julia](Usage-from-Julia)
 * [MATLAB](Usage-from-MATLAB)
 * [YALMIP](Usage-from-YALMIP)
+* [Python](Usage-from-Python)
