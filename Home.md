@@ -12,3 +12,4 @@ This wiki contains information about how to use ECOS.
 * [C](Usage-from-C)
 * [CVX](Usage-from-CVX)
 * [CVXPY](Usage-from-CVXPY)
+* [Julia](Usage-from-Julia)
