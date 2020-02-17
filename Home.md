@@ -14,3 +14,4 @@ This wiki contains information about how to use ECOS.
 * [CVXPY](Usage-from-CVXPY)
 * [Julia](Usage-from-Julia)
 * [MATLAB](Usage-from-MATLAB)
+* [YALMIP](Usage-from-YALMIP)
