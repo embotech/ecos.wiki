@@ -37,8 +37,8 @@ and an example of usage can be found in `test/direct.jl`.
 ECOS.jl also supports the [JuliaOpt](http://www.juliaopt.org/)
 [MathProgBase](https://github.com/JuliaOpt/MathProgBase.jl) standard
 solver interface. This interface can be used to solve linear programs
-using `loadproblem\!` (see `test/mpb\_lin.jl`) and SOCPs through
-`loadconicproblem\!`
+using `loadproblem!` (see `test/mpb_lin.jl`) and SOCPs through
+`loadconicproblem!`
 ([documentation](http://mathprogbasejl.readthedocs.org/en/latest/conic.html),
 `MathProgBase.jl/test/conicinterface.jl`). Thanks to this support ECOS can
 be used as a solver with both the
