@@ -15,6 +15,5 @@ to select ECOS as the solver for your problem.
 % Solve 1000 SOCPs  
 x = sdpvar(3,1);  
 Ufo = [norm(x) <= 2, norm(x+1) <= 2];  
-plot(Ufo, x, 'y', 1000,
-sdpsettings('solver', 'ecos'));  
+plot(Ufo, x, 'y', 1000, sdpsettings('solver', 'ecos'));  
 ```
