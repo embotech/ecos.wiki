@@ -44,18 +44,18 @@ where you have to pass the following arguments:
 
 | Argument      | Description                                 |
 | ------------- | ------------------------------------------- |
-| n             | Number of primal variables                  |
-| m             | Number of constraints, i.e. dimension 1 of the matrix ![](https://latex.codecogs.com/png.latex?h%20 "h ")             |
-| p             | Number of equality constraints, i.e. dimension 1 of matrix ![](https://latex.codecogs.com/png.latex?A "A") and length of vector ![](https://latex.codecogs.com/png.latex?b "b") |
-| l             | Dimension of the positive orthant ![](https://latex.codecogs.com/png.latex?R_%7B%2B%7D%5E%7Bl%7D "R_{+}^{l}")   |
-| ncones        | Number of second-order cones present in problem                                                                 |
-| q             | Array of length ncones; q\[i\] defines the dimension of the cone i                                              |
-| e             | Number of exponential cones present in problem                                                                  |
-| Gpr, Gjc, Gir | Arrays for matrix ![G](https://latex.codecogs.com/png.latex?G "G") in column compressed storage (CCS)   |
-| Apr, Ajc, Air | Arrays for matrix ![A](https://latex.codecogs.com/png.latex?A "A") in column compressed storage (CCS). Can be NULL if no equality constraints are present  |
-| c             | Array of length n  |
-| h             | Array of length m   |
-| b             | Array of length p. Can be NULL if no equality constraints are present      |
+| `n`             | Number of primal variables                  |
+| `m`             | Number of constraints, i.e. dimension 1 of the matrix ![](https://latex.codecogs.com/png.latex?h%20 "h ")             |
+| `p`             | Number of equality constraints, i.e. dimension 1 of matrix ![](https://latex.codecogs.com/png.latex?A "A") and length of vector ![](https://latex.codecogs.com/png.latex?b "b") |
+| `l`             | Dimension of the positive orthant ![](https://latex.codecogs.com/png.latex?R_%7B%2B%7D%5E%7Bl%7D "R_{+}^{l}")   |
+| `ncones`        | Number of second-order cones present in problem                                                                 |
+| `q`             | Array of length ncones; q\[i\] defines the dimension of the cone i                                              |
+| `e`             | Number of exponential cones present in problem                                                                  |
+| `Gpr, Gjc, Gir` | Arrays for matrix ![G](https://latex.codecogs.com/png.latex?G "G") in column compressed storage (CCS)   |
+| `Apr, Ajc, Air` | Arrays for matrix ![A](https://latex.codecogs.com/png.latex?A "A") in column compressed storage (CCS). Can be NULL if no equality constraints are present  |
+| `c`             | Array of length n  |
+| `h`             | Array of length m   |
+| `b`             | Array of length p. Can be NULL if no equality constraints are present      |
 
 **NOTE:** The problem data c, G, h, A, b may be modified by ECOS for
 scaling purposes. Please ensure it resides in writeable memory.
@@ -150,11 +150,11 @@ additional arrays:
 
 | Argument        | Description                                                                                                                 |
 | --------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| num\_bool\_vars | Number of boolean variables in the problem                                                                                  |
-| bool\_vars\_idx | Array with indices of boolean variables (0-based indexing, must be strictly monotonically increasing)                       |
-| num\_int\_vars  | Number of integer variables in the problem                                                                                  |
-| int\_vars\_idx  | Array with indices of integer variables (0-based indexing, must be strictly monotonically increasing)                       |
-| settings\_bb    | Struct carrying custom settings for the branch-and-bound module. This argument can be NULL if default settings are desired. |
+| `num_bool_vars` | Number of boolean variables in the problem                                                                                  |
+| `bool_vars_idx` | Array with indices of boolean variables (0-based indexing, must be strictly monotonically increasing)                       |
+| `num_int_vars`  | Number of integer variables in the problem                                                                                  |
+| `int_vars_idx`  | Array with indices of integer variables (0-based indexing, must be strictly monotonically increasing)                       |
+| `settings_bb`   | Struct carrying custom settings for the branch-and-bound module. This argument can be NULL if default settings are desired. |
 
 The setup function returns a struct of type ecos\_bb\_pwork, which you
 need to define first.
